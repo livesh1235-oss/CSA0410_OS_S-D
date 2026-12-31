@@ -1,0 +1,71 @@
+============================================================
+ Exp 01: File and Directory Operations
+============================================================
+Working directory (temp): /tmp/os_exp01.KxOAwF
+
+--- [1] pwd (Print Working Directory) ---
+/tmp/os_exp01.KxOAwF
+
+--- [2] mkdir -p (Create nested directories) ---
+backup
+projects
+
+./backup:
+
+./projects:
+os_lab
+
+./projects/os_lab:
+docs
+src
+
+./projects/os_lab/docs:
+
+./projects/os_lab/src:
+
+--- [3] touch & redirection (Create files) ---
+total 8
+drwxr-xr-x@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 .
+drwxr-xr-x@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 ..
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel    0 Dec 29 13:39 notes.txt
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel   64 Dec 29 13:39 readme.txt
+
+--- [4] cat, head, tail, wc (Inspect file contents) ---
+cat readme.txt:
+CSA0410 Operating Systems Lab
+Process management and scheduling
+wc readme.txt (lines words bytes):
+       2       8      64 projects/os_lab/docs/readme.txt
+
+--- [5] cp (Copy file & directory) ---
+total 8
+drwxr-xr-x@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 .
+drwx------@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 ..
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel   64 Dec 29 13:39 readme_copy.txt
+drwxr-xr-x@ 3 m.s.liveshvetrivel  wheel   96 Dec 29 13:39 src_copy
+
+--- [6] mv (Move / Rename file) ---
+total 8
+drwxr-xr-x@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 .
+drwx------@ 4 m.s.liveshvetrivel  wheel  128 Dec 29 13:39 ..
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel   64 Dec 29 13:39 readme_renamed.txt
+drwxr-xr-x@ 3 m.s.liveshvetrivel  wheel   96 Dec 29 13:39 src_copy
+
+--- [7] find (Search files by extension) ---
+./backup/readme_renamed.txt
+./backup/src_copy/main.c
+./projects/os_lab/docs/notes.txt
+./projects/os_lab/docs/readme.txt
+./projects/os_lab/src/main.c
+
+--- [8] ln -s (Create symbolic link) ---
+lrwxr-xr-x@ 1 m.s.liveshvetrivel  wheel  52 Dec 29 13:39 readme_link.txt -> /tmp/os_exp01.KxOAwF/projects/os_lab/docs/readme.txt
+
+--- [9] rm & rmdir (Delete file and empty directory) ---
+Remaining files after cleanup:
+./backup/src_copy/main.c
+./projects/os_lab/docs/notes.txt
+./projects/os_lab/docs/readme.txt
+./projects/os_lab/src/main.c
+
+Experiment 1 completed successfully.

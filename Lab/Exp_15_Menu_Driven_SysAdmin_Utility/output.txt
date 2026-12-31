@@ -1,0 +1,69 @@
+============================================================
+ Exp 15: Menu-Driven System Administration Utility
+============================================================
+(Running automated demo with choices: 1, 2, 4, 6)
+
+==============================================
+   System Administration Utility Menu
+==============================================
+ 1. System Information & Uptime
+ 2. Disk Usage Summary
+ 3. Memory Overview
+ 4. Top 5 Running Processes (by CPU)
+ 5. Current User & Active Sessions
+ 6. Exit
+----------------------------------------------
+Enter choice [1-6]: 1
+[Selected 1] System Information & Uptime:
+  Host   : MSLIVESHs-MacBook-M4Pro.local
+  Kernel : Darwin 25.5.0 arm64
+  Uptime : 13:45  up 43 days, 17:54, 1 user, load averages: 1.26 1.87 1.81
+
+==============================================
+   System Administration Utility Menu
+==============================================
+ 1. System Information & Uptime
+ 2. Disk Usage Summary
+ 3. Memory Overview
+ 4. Top 5 Running Processes (by CPU)
+ 5. Current User & Active Sessions
+ 6. Exit
+----------------------------------------------
+Enter choice [1-6]: 2
+[Selected 2] Disk Usage Summary:
+  Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+  /dev/disk3s1s1   926Gi    16Gi   735Gi     3%    459k  4.3G    0%   /
+
+==============================================
+   System Administration Utility Menu
+==============================================
+ 1. System Information & Uptime
+ 2. Disk Usage Summary
+ 3. Memory Overview
+ 4. Top 5 Running Processes (by CPU)
+ 5. Current User & Active Sessions
+ 6. Exit
+----------------------------------------------
+Enter choice [1-6]: 4
+[Selected 4] Top 5 Running Processes (by CPU):
+    PID  %CPU %MEM UCOMM
+  32494  26.2  0.9 Google Chrome He
+    403   8.9  1.1 WindowServer    
+  44035   3.1  1.4 Google Chrome He
+  32488   0.6  2.6 Google Chrome   
+    546   0.6  0.2 com.apple.Driver
+
+==============================================
+   System Administration Utility Menu
+==============================================
+ 1. System Information & Uptime
+ 2. Disk Usage Summary
+ 3. Memory Overview
+ 4. Top 5 Running Processes (by CPU)
+ 5. Current User & Active Sessions
+ 6. Exit
+----------------------------------------------
+Enter choice [1-6]: 6
+[Selected 6] Exiting System Administration Utility. Goodbye!
+
+Experiment 15 completed successfully.

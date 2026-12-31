@@ -1,0 +1,36 @@
+============================================================
+ Exp 13: File Metadata & Permission Modification Syscalls
+============================================================
+
+--- [1] Initial Metadata via fstat() [mode 0644] ---
+Inode Number       : 11973670
+File Size          : 41 bytes
+Hard Links         : 1
+Owner UID / GID    : 501 / 0
+Permissions        : -rw-r--r-- (octal 0644)
+Last Modified      : 2026-12-29 13:39:50
+
+--- [2] After chmod(0751) via stat() ---
+Inode Number       : 11973670
+File Size          : 41 bytes
+Hard Links         : 1
+Owner UID / GID    : 501 / 0
+Permissions        : -rwxr-x--x (octal 0751)
+Last Modified      : 2026-12-29 13:39:50
+
+--- [3] Access Verification via access() ---
+Read permission  (R_OK) : GRANTED
+Write permission (W_OK) : GRANTED
+Exec permission  (X_OK) : GRANTED
+
+--- [4] After chmod(0400) (Owner Read-Only) ---
+Inode Number       : 11973670
+File Size          : 41 bytes
+Hard Links         : 1
+Owner UID / GID    : 501 / 0
+Permissions        : -r-------- (octal 0400)
+Last Modified      : 2026-12-29 13:39:50
+Write permission (W_OK) : DENIED
+
+Cleaned up '/tmp/os_exp13_meta.txt'.
+Experiment 13 completed successfully.

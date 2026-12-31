@@ -1,0 +1,43 @@
+============================================================
+ Exp 02: System Information and Resource Monitoring
+============================================================
+
+--- [1] System Identity ---
+Hostname      : MSLIVESHs-MacBook-M4Pro.local
+Current User  : m.s.liveshvetrivel
+OS / Kernel   : Darwin 25.5.0 arm64
+Date & Time   : 2026-12-29 13:45:10 IST
+OS Version    : macOS 26.5 (Build 25F71)
+
+--- [2] Uptime and Load Average ---
+13:45  up 43 days, 17:54, 1 user, load averages: 1.28 1.89 1.82
+
+--- [3] CPU Information ---
+CPU Brand     : Apple M4 Pro
+Logical CPUs  : 14
+Physical CPUs : 14
+
+--- [4] Memory Summary ---
+Total RAM     : 24.00 GB
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    10095.
+Pages active:                                 567948.
+Pages inactive:                               560684.
+Pages speculative:                              8226.
+Pages throttled:                                   0.
+Pages wired down:                             212539.
+Pages purgeable:                               15178.
+
+--- [5] Disk Usage (Root Filesystem) ---
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   926Gi    16Gi   735Gi     3%    459k  4.3G    0%   /
+
+--- [6] Top 5 Processes by CPU ---
+  PID USER              %CPU %MEM UCOMM
+  403 _windowserver     36.8  1.1 WindowServer    
+ 3655 m.s.liveshvetrivel  36.1  1.3 Antigravity     
+44743 m.s.liveshvetrivel  31.7  1.6 Antigravity Help
+ 3659 m.s.liveshvetrivel  16.5  0.5 Antigravity Help
+45231 m.s.liveshvetrivel  15.6  0.1 Python          
+
+Experiment 2 completed successfully.

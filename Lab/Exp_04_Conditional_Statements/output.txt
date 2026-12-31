@@ -1,0 +1,32 @@
+============================================================
+ Exp 04: Conditional Statements (if, elif, else, case)
+============================================================
+
+--- [1] if-else: Even or Odd Check ---
+14 is EVEN
+27 is ODD
+
+--- [2] if-elif-else: Student Grade Calculator ---
+Marks: 92 -> Grade: S (Outstanding)
+Marks: 78 -> Grade: B (Very Good)
+Marks: 61 -> Grade: C (Pass)
+Marks: 38 -> Grade: F (Fail)
+
+--- [3] Nested if: Largest of Three Numbers ---
+Numbers: 45, 89, 62
+Largest: 89
+
+--- [4] File Test Operators ---
+/Users/m.s.liveshvetrivel/.gemini/antigravity/scratch/CSA0410_OS_S-D/Exp_04_Conditional_Statements/exp04_conditionals.sh exists (-e)
+  -> It is a regular file (-f)
+  -> It is readable (-r)
+  -> It is non-empty (-s)
+
+--- [5] case Statement: Day Classifier ---
+Mon -> Weekday
+Wed -> Weekday
+Sat -> Weekend
+Sun -> Weekend
+Invalid -> Unknown day
+
+Experiment 4 completed successfully.

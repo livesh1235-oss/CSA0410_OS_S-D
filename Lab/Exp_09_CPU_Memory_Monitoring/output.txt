@@ -1,0 +1,25 @@
+============================================================
+ Exp 09: CPU and Memory Utilization Monitoring
+============================================================
+Host OS : Darwin | Samples: 3
+
+--- [1] Periodic Utilization Samples ---
+Timestamp  CPU Usage                              Memory Usage        
+---------  ---------                              ------------        
+13:45:10   9.14% user, 10.57% sys, 80.28% idle    14703/24576 MB (59.8%)
+13:45:12   3.37% user, 8.51% sys, 88.11% idle     14314/24576 MB (58.2%)
+13:45:13   3.18% user, 7.78% sys, 89.3% idle      14144/24576 MB (57.6%)
+
+--- [2] Load Average & Core Count ---
+Logical Cores : 14
+Load Average  : { 1.26 1.87 1.81 }
+
+--- [3] Top 5 Memory-Consuming Processes ---
+  PID %MEM  %CPU UCOMM
+32488  2.6   0.9 Google Chrome   
+44223  2.4   0.0 Google Chrome He
+44675  2.1   0.0 Google Chrome He
+44115  2.1   0.0 Google Chrome He
+44868  2.0   0.0 WhatsApp        
+
+Experiment 9 completed successfully.

@@ -1,0 +1,35 @@
+============================================================
+ Exp 14: Log File Analysis and Error Detection
+============================================================
+
+--- [1] Log Severity Summary ---
+Total Entries : 12
+INFO          : 5
+WARNING       : 2
+ERROR         : 4
+CRITICAL      : 1
+
+--- [2] Detected ERROR & CRITICAL Entries ---
+2026-12-29 09:07:10 [ERROR]    nginx: Connection refused on port 8080
+2026-12-29 09:10:02 [ERROR]    db: Query timeout after 30s
+2026-12-29 09:12:19 [CRITICAL] kernel: Out of memory event detected
+2026-12-29 09:15:27 [ERROR]    nginx: Upstream gateway timeout (504)
+2026-12-29 09:20:11 [ERROR]    nginx: Connection refused on port 8080
+
+--- [3] Error Count by Service ---
+   3 nginx
+   1 kernel
+   1 db
+
+--- [4] Duplicate/Recurring Error Messages ---
+   2 nginx: Connection refused on port 8080
+   1 nginx: Upstream gateway timeout (504)
+   1 db: Query timeout after 30s
+
+--- [5] Saved Analysis Report ---
+Log Analysis Report - 2026-12-29 13:39:50
+Total=12 INFO=5 WARNING=2 ERROR=4 CRITICAL=1
+
+[ALERT] 1 CRITICAL issue(s) require immediate attention!
+
+Experiment 14 completed successfully.

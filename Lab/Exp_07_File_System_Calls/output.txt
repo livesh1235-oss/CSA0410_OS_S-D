@@ -1,0 +1,17 @@
+============================================================
+ Exp 07: System Calls - File Create, Write, Read, Delete
+============================================================
+
+[1] open()   : Created '/tmp/os_exp07_demo.txt' (fd = 3)
+[2] write()  : Wrote 63 bytes total
+[3] lseek()  : Offset reset to 0
+[4] read()   : Read 63 bytes:
+----------------------------------------
+Hello from POSIX system calls!
+Line 2: Appended using write().
+----------------------------------------
+[5] close()  : Closed fd = 3
+[6] unlink() : Deleted '/tmp/os_exp07_demo.txt'
+[7] Verify   : File no longer exists on disk.
+
+Experiment 7 completed successfully.

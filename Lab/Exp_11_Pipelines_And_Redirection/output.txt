@@ -1,0 +1,48 @@
+============================================================
+ Exp 11: Command Pipelines and I/O Redirection
+============================================================
+
+--- [1] Output Redirection (> overwrite, >> append) ---
+Created fruits.txt with 7 lines.
+
+--- [2] Input Redirection (<) ---
+Sorted lines read via 'sort < fruits.txt':
+apple
+apple
+apple
+banana
+banana
+cherry
+date
+
+--- [3] Here-Document Redirection (<<EOF) ---
+scores.txt content:
+Arun 88
+Bala 95
+Divya 72
+Kiran 91
+Meena 84
+
+--- [4] Error Redirection (2> and 2>&1) ---
+Captured stderr in error.log:
+ls: /nonexistent_path_os_lab: No such file or directory
+Combined stdout+stderr lines: 2
+
+--- [5] Multi-Stage Pipeline (sort | uniq -c | sort -nr) ---
+Word frequency in fruits.txt:
+   3 apple
+   2 banana
+   1 date
+   1 cherry
+
+--- [6] Pipeline with tee (save intermediate & display) ---
+Students scoring >= 85:
+Bala 95
+Kiran 91
+Arun 88
+Saved to top_students.txt (3 entries).
+
+--- [7] Pipeline with grep & wc ---
+Count of lines containing 'apple': 3
+
+Experiment 11 completed successfully.

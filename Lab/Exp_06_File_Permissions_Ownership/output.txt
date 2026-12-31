@@ -1,0 +1,36 @@
+============================================================
+ Exp 06: File Permissions and Ownership Management
+============================================================
+echo 'Permission test file' > demo.txt
+Initial state:
+  -rw-r--r-- (644)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=demo.txt
+
+--- [1] Symbolic chmod: chmod u+x,go-r demo.txt ---
+  -rwx------ (700)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=demo.txt
+
+--- [2] Octal chmod: chmod 754 demo.txt ---
+  -rwxr-xr-- (754)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=demo.txt
+
+--- [3] Octal chmod (read-only): chmod 444 demo.txt ---
+  -r--r--r-- (444)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=demo.txt
+  Verified: readable by owner, NOT writable by owner
+
+--- [4] Restore writable permission: chmod 644 demo.txt ---
+  -rw-r--r-- (644)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=demo.txt
+
+--- [5] umask Demonstration ---
+Current umask : 0022
+Newly created file with current umask:
+  -rw-r--r-- (644)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=default_file.txt
+Newly created directory with current umask:
+  drwxr-xr-x (755)  owner=m.s.liveshvetrivel(501)  group=wheel(0)  file=default_dir
+
+--- [6] Ownership Information & chown/chgrp Syntax ---
+Current UID/User : 501 (m.s.liveshvetrivel)
+Current GID/Group: 20 (staff)
+After chgrp staff demo.txt:
+  -rw-r--r-- (644)  owner=m.s.liveshvetrivel(501)  group=staff(20)  file=demo.txt
+Note: Changing owner to a different user requires elevated privileges:
+  Linux/macOS: sudo chown <new_user>:<new_group> demo.txt
+
+Experiment 6 completed successfully.

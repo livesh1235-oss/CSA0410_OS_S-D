@@ -1,0 +1,39 @@
+============================================================
+ Exp 10: Automated File Backup and Recovery
+============================================================
+
+--- [1] Original Source Files ---
+./config.cfg
+./docs/report.txt
+./tasks.csv
+
+--- [2] Creating Compressed Backup Archive ---
+Archive created : data_backup_20261229_133947.tar.gz
+Archive size    : 722 bytes
+SHA-256         : f2077d49559136686974458a606b1d6f3c2ad24296083372cd26cddb4d6d2dc6
+
+--- [3] Verifying Archive Contents & Checksum ---
+./
+./config.cfg
+./docs/
+./docs/report.txt
+./tasks.csv
+Checksum status : VERIFIED (OK)
+
+--- [4] Simulating Data Loss (Deleting report.txt & config.cfg) ---
+Remaining source files:
+./tasks.csv
+
+--- [5] Recovering Files from Backup ---
+Recovered files:
+./config.cfg
+./docs/report.txt
+./tasks.csv
+Recovered report.txt content: OS Lab Report - Draft 1
+
+--- [6] Backup Directory Listing ---
+total 16
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel   722B Dec 29 13:39 data_backup_20261229_133947.tar.gz
+-rw-r--r--@ 1 m.s.liveshvetrivel  wheel    65B Dec 29 13:39 data_backup_20261229_133947.tar.gz.sha256
+
+Experiment 10 completed successfully.

@@ -1,0 +1,40 @@
+============================================================
+ Exp 03: Variables, Operators, and Expressions
+============================================================
+
+--- [1] Variables ---
+Student Name : Livesh
+Course Code  : CSA0410
+Values       : A=25, B=7
+Script Name  : /Users/m.s.liveshvetrivel/.gemini/antigravity/scratch/CSA0410_OS_S-D/Exp_03_Variables_Operators_Expressions/exp03_vars_ops.sh
+PID          : 44933
+
+--- [2] Arithmetic Operators ---
+Addition       (A + B)  = 32
+Subtraction    (A - B)  = 18
+Multiplication (A * B)  = 175
+Integer Div    (A / B)  = 3
+Modulus        (A % B)  = 4
+Power          (2 ** 5) = 32
+Compound (X=10; X+=5)   = 15
+
+--- [3] Floating-Point Expression (using awk) ---
+Float Division (25 / 7)        = 3.5714
+Area of Circle (radius = 5)    = 78.54
+
+--- [4] Relational Operators ---
+25 is greater than 7 (-gt)
+25 is not equal to 7 (-ne)
+7 is less than or equal to 10 (-le)
+
+--- [5] Logical Operators ---
+AND condition TRUE: A > 10 && B < 10
+OR condition TRUE:  A == 0 || B == 7
+
+--- [6] String Operators & Parameter Expansion ---
+Concatenated   : Operating Systems
+String Length  : 17
+Substring(0,9) : Operating
+Default Value  : FallbackValue
+
+Experiment 3 completed successfully.

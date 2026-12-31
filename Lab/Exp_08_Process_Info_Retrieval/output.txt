@@ -1,0 +1,34 @@
+============================================================
+ Exp 08: Process Information Retrieval (System Interfaces)
+============================================================
+
+--- [1] Basic Process Identifiers ---
+Process ID (PID)        : 44984
+Parent PID (PPID)       : 44888
+Process Group ID (PGID) : 44888
+Session ID (SID)        : 44888
+Real / Effective UID    : 501 / 501
+Real / Effective GID    : 20 / 20
+
+--- [2] Current Working Directory ---
+CWD                     : /Users/m.s.liveshvetrivel/.gemini/antigravity/scratch/CSA0410_OS_S-D/Exp_08_Process_Info_Retrieval
+
+--- [3] Kernel / OS Interface (uname) ---
+System Name             : Darwin
+Node Name               : MSLIVESHs-MacBook-M4Pro.local
+Release                 : 25.5.0
+Machine                 : arm64
+
+--- [4] Process Details (macOS libproc interface) ---
+Executable Path         : /private/tmp/csa0410_bins/exp08_proc_info
+Virtual Memory Size     : 425097.34 MB
+Resident Memory (RSS)   : 1.38 MB
+Active Threads          : 1
+Priority                : 31
+
+--- [5] Resource Usage (getrusage) ---
+User CPU Time           : 0.001189 sec
+System CPU Time         : 0.001576 sec
+Max Resident Set Size   : 1441792
+
+Experiment 8 completed successfully.
